@@ -5,14 +5,14 @@
 
 // ---------- Datos de los platos (para el modal y el cotizador) ----------
 const platos = {
-    'fricase': { nombre: 'Fricasé Paceño', precio: 38, img: 'img/fricase.jpg', detalle: 'Sopa espesa de cerdo con ají amarillo, mote y chuño. Es el plato que los paceños piden para curar la resaca del domingo.', ingredientes: 'Cerdo, ají amarillo, mote, chuño, orégano, ají colorado' },
-    'sajta': { nombre: 'Sajta de Pollo', precio: 35, img: 'img/sajta.jpg', detalle: 'Presas de pollo bañadas en ají amarillo picante, servidas con chuño, papa y arroz. Un clásico del altiplano.', ingredientes: 'Pollo, ají amarillo, chuño, papa, arroz, cebolla verde' },
-    'plato-paceno': { nombre: 'Plato Paceño', precio: 30, img: 'img/plato-paceno.jpg', detalle: 'Choclo, queso fresco, habas y papas cocidas con llajua. Sencillo, fresco y muy nuestro.', ingredientes: 'Choclo, queso de Achacachi, habas, papa, llajua' },
-    'saltena': { nombre: 'Salteñas', precio: 9, img: 'img/saltena.jpg', detalle: 'Empanada jugosa de masa dulce con relleno de carne, papa y arvejas. Se come de mañana y con cuidado para que no se derrame el jugo.', ingredientes: 'Carne, papa, arvejas, huevo, aceituna, masa horneada' },
-    'chairo': { nombre: 'Chairo Paceño', precio: 28, img: 'img/chairo.jpg', detalle: 'Sopa tradicional de chuño, carne de cordero, verduras y chalona. Calienta el cuerpo en las noches frías de La Paz.', ingredientes: 'Chuño, carne de cordero, zanahoria, arveja, papa, perejil' },
-    'anticuchos': { nombre: 'Anticuchos', precio: 25, img: 'img/anticuchos.jpg', detalle: 'Brochetas de corazón de res marinadas, acompañadas de papa y llajua. Típico de las noches paceñas.', ingredientes: 'Corazón de res, papa, llajua, ají colorado, comino' },
-    'api-pastel': { nombre: 'Api con Pastel', precio: 15, img: 'img/api-pastel.jpg', detalle: 'Bebida caliente de maíz morado con canela y clavo de olor, acompañada de un pastel frito con azúcar.', ingredientes: 'Maíz morado, canela, clavo de olor, limón, harina, queso' },
-    'sopa-mani': { nombre: 'Sopa de Maní', precio: 26, img: 'img/sopa-mani.jpg', detalle: 'Sopa cremosa de maní con fideo, papa frita y trozos de carne.', ingredientes: 'Maní, carne, fideo, papa, arvejas, perejil' }
+    'fricase': { nombre: 'Fricasé Paceño', precio: 38, img: 'img/FricasePaceño.jpg', detalle: 'Sopa espesa de cerdo con ají amarillo, mote y chuño. Es el plato que los paceños piden para curar la resaca del domingo.', ingredientes: 'Cerdo, ají amarillo, mote, chuño, orégano, ají colorado' },
+    'sajta': { nombre: 'Sajta de Pollo', precio: 35, img: 'img/SajtaDePollo.jpg', detalle: 'Presas de pollo bañadas en ají amarillo picante, servidas con chuño, papa y arroz. Un clásico del altiplano.', ingredientes: 'Pollo, ají amarillo, chuño, papa, arroz, cebolla verde' },
+    'plato-paceno': { nombre: 'Plato Paceño', precio: 30, img: 'img/PlatoPaceño.jpg', detalle: 'Choclo, queso fresco, habas y papas cocidas con llajua. Sencillo, fresco y muy nuestro.', ingredientes: 'Choclo, queso de Achacachi, habas, papa, llajua' },
+    'saltena': { nombre: 'Salteñas', precio: 9, img: 'img/Salteñas_de_Bolivia.jpg', detalle: 'Empanada jugosa de masa dulce con relleno de carne, papa y arvejas. Se come de mañana y con cuidado para que no se derrame el jugo.', ingredientes: 'Carne, papa, arvejas, huevo, aceituna, masa horneada' },
+    'chairo': { nombre: 'Chairo Paceño', precio: 28, img: 'img/ChairoPaceño.jpg', detalle: 'Sopa tradicional de chuño, carne de cordero, verduras y chalona. Calienta el cuerpo en las noches frías de La Paz.', ingredientes: 'Chuño, carne de cordero, zanahoria, arveja, papa, perejil' },
+    'anticuchos': { nombre: 'Anticuchos', precio: 25, img: 'img/Anticucho.jpg', detalle: 'Brochetas de corazón de res marinadas, acompañadas de papa y llajua. Típico de las noches paceñas.', ingredientes: 'Corazón de res, papa, llajua, ají colorado, comino' },
+    'api-pastel': { nombre: 'Api con Pastel', precio: 15, img: 'img/ApiPastel.jpg', detalle: 'Bebida caliente de maíz morado con canela y clavo de olor, acompañada de un pastel frito con azúcar.', ingredientes: 'Maíz morado, canela, clavo de olor, limón, harina, queso' },
+    'sopa-mani': { nombre: 'Sopa de Maní', precio: 26, img: 'img/sopa de mani.jpg', detalle: 'Sopa cremosa de maní con fideo, papa frita y trozos de carne.', ingredientes: 'Maní, carne, fideo, papa, arvejas, perejil' }
 };
 
 const $ = (s, c = document) => c.querySelector(s);
