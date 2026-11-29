@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Menú de platos típicos paceños con precios: fricasé, sajta, salteñas, chairo y más.">
+    <title>Catálogo | Sabores de mi tierra - Comida paceña</title>
+    <link rel="icon" type="image/png" href="img/Sabores de mi tierra Sello.png">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <!-- Enlace cdn de Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- Enlace de archivo CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Inicio del header -->
+    <header>
+        <a href="index.html" class="logo"><img src="img/Sabores de mi tierra Sello.png" alt="Logo Sabores de mi tierra">Sabores <span>de mi tierra</span></a>
+
+        <nav class="navbar">
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a class="active" href="catalogo.html">Catálogo</a>
+            <a href="recursos.html">Recursos</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <div class="icons">
+            <i class="fas fa-bars" id="menu-bars"></i>
+            <i class="fas fa-search" id="search-icon" title="Buscar"></i>
+            <i class="fas fa-moon" id="tema-btn" title="Cambiar tema"></i>
+            <a href="catalogo.html#cotizador" class="fas fa-shopping-cart" title="Cotizar mi pedido"></a>
+        </div>
+    </header>
+    <!-- Final del header -->
+
+    <!-- formulario de búsqueda -->
+    <form action="catalogo.html" id="search-form">
+        <input type="search" placeholder="Busca un plato (pollo, chuño, maní...)" name="q" id="search-box">
+        <label for="search-box" class="fas fa-search"></label>
+        <i class="fas fa-times" id="close"></i>
+    </form>
+
+    <main>
+    <section class="page-banner">
+        <h1>Nuestro menú</h1>
+        <p>Ocho platillos que cuentan la historia de La Paz</p>
+    </section>
+
+    <section class="menu" id="menu">
+        <h3 class="sub-heading">Catálogo</h3>
+        <h1 class="heading">Ocho sabores, una sola tierra</h1>
+
+        <div class="buscador-pagina">
+            <input type="search" id="buscador" placeholder="Buscar un plato (ej. pollo, chuño, maní...)" aria-label="Buscar plato">
+        </div>
+
+        <div class="filtros" role="group" aria-label="Filtrar por categoría">
+            <button type="button" class="activo" data-filtro="todos">Todos</button>
+            <button type="button" data-filtro="fuertes">Platos fuertes</button>
+            <button type="button" data-filtro="sopas">Sopas</button>
+            <button type="button" data-filtro="snacks">Snacks</button>
+            <button type="button" data-filtro="bebidas">Bebidas</button>
+        </div>
+
+        <div class="box-container">
+
+            <div class="box" data-categoria="sopas">
+                <div class="image">
+                    <img src="img/FricasePaceño.jpg" alt="Fricasé Paceño" loading="lazy">
+                    <span class="etiqueta">Sopa</span>
+                    <i class="fas fa-heart" data-plato="fricase" title="Favorito"></i>
+                </div>
+                <div class="content">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h3>Fricasé Paceño</h3>
+                    <p>Sopa espesa de cerdo con ají amarillo, mote y chuño.</p>
+                    <a href="#" class="btn" data-pedir="fricase">Cotizar</a>
+                    <a href="#" class="btn gold" data-ver="fricase">Detalles</a>
+                    <span class="precio">Bs 38</span>
+                </div>
+            </div>
+
+            <div class="box" data-categoria="fuertes">
+                <div class="image">
+                    <img src="img/SajtaDePollo.jpg" alt="Sajta de Pollo" loading="lazy">
+                    <span class="etiqueta">Plato fuerte</span>
+                    <i class="fas fa-heart" data-plato="sajta" title="Favorito"></i>
+                </div>
+                <div class="content">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                    <h3>Sajta de Pollo</h3>
+                    <p>Pollo en salsa de ají amarillo con chuño, papa y arroz.</p>
+                    <a href="#" class="btn" data-pedir="sajta">Cotizar</a>
+                    <a href="#" class="btn gold" data-ver="sajta">Detalles</a>
+                    <span class="precio">Bs 35</span>
+                </div>
+            </div>
+
+            <div class="box" data-categoria="fuertes">
+                <div class="image">
+                    <img src="img/PlatoPaceño.jpg" alt="Plato Paceño" loading="lazy">
+                    <span class="etiqueta">Plato fuerte</span>
+                    <i class="fas fa-heart" data-plato="plato-paceno" title="Favorito"></i>
+                </div>
+                <div class="content">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h3>Plato Paceño</h3>
+                    <p>Choclo, queso, habas y papas con llajua.</p>
+                    <a href="#" class="btn" data-pedir="plato-paceno">Cotizar</a>
+                    <a href="#" class="btn gold" data-ver="plato-paceno">Detalles</a>
+                    <span class="precio">Bs 30</span>
+                </div>
+            </div>
+
+            <div class="box" data-categoria="snacks">
+                <div class="image">
+                    <img src="img/Salteñas_de_Bolivia.jpg" alt="Salteñas" loading="lazy">
+                    <span class="etiqueta">Snack</span>
+                    <i class="fas fa-heart" data-plato="saltena" title="Favorito"></i>
+                </div>
+                <div class="content">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                    <h3>Salteñas</h3>
+                    <p>Empanada jugosa de masa dulce, carne y arvejas.</p>
+                    <a href="#" class="btn" data-pedir="saltena">Cotizar</a>
+                    <a href="#" class="btn gold" data-ver="saltena">Detalles</a>
+                    <span class="precio">Bs 9</span>
+                </div>
+            </div>
+
+            <div class="box" data-categoria="sopas">
+                <div class="image">
+                    <img src="img/ChairoPaceño.jpg" alt="Chairo Paceño" loading="lazy">
+                    <span class="etiqueta">Sopa</span>
+                    <i class="fas fa-heart" data-plato="chairo" title="Favorito"></i>
+                </div>
+                <div class="content">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h3>Chairo Paceño</h3>
+                    <p>Sopa de chuño, cordero y verduras para el frío.</p>
+                    <a href="#" class="btn" data-pedir="chairo">Cotizar</a>
+                    <a href="#" class="btn gold" data-ver="chairo">Detalles</a>
+                    <span class="precio">Bs 28</span>
+                </div>
+            </div>
+
+            <div class="box" data-categoria="snacks">
+                <div class="image">
+                    <img src="img/Anticucho.jpg" alt="Anticuchos" loading="lazy">
+                    <span class="etiqueta">Snack</span>
+                    <i class="fas fa-heart" data-plato="anticuchos" title="Favorito"></i>
+                </div>
+                <div class="content">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                    <h3>Anticuchos</h3>
+                    <p>Brochetas de corazón de res con papa y llajua.</p>
+                    <a href="#" class="btn" data-pedir="anticuchos">Cotizar</a>
+                    <a href="#" class="btn gold" data-ver="anticuchos">Detalles</a>
+                    <span class="precio">Bs 25</span>
+                </div>
+            </div>
+
+            <div class="box" data-categoria="bebidas">
+                <div class="image">
+                    <img src="img/ApiPastel.jpg" alt="Api con Pastel" loading="lazy">
+                    <span class="etiqueta">Bebida</span>
+                    <i class="fas fa-heart" data-plato="api-pastel" title="Favorito"></i>
+                </div>
+                <div class="content">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <h3>Api con Pastel</h3>
+                    <p>Api de maíz morado caliente con pastel frito.</p>
+                    <a href="#" class="btn" data-pedir="api-pastel">Cotizar</a>
+                    <a href="#" class="btn gold" data-ver="api-pastel">Detalles</a>
+                    <span class="precio">Bs 15</span>
+                </div>
+            </div>
+
+            <div class="box" data-categoria="sopas">
+                <div class="image">
+                    <img src="img/sopa de mani.jpg" alt="Sopa de Maní" loading="lazy">
+                    <span class="etiqueta">Sopa</span>
+                    <i class="fas fa-heart" data-plato="sopa-mani" title="Favorito"></i>
+                </div>
+                <div class="content">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                    <h3>Sopa de Maní</h3>
+                    <p>Sopa cremosa de maní con fideo y papa frita.</p>
+                    <a href="#" class="btn" data-pedir="sopa-mani">Cotizar</a>
+                    <a href="#" class="btn gold" data-ver="sopa-mani">Detalles</a>
+                    <span class="precio">Bs 26</span>
+                </div>
+            </div>
+        </div>
+        <p class="sin-resultados" id="sin-resultados">No encontramos platos con esa búsqueda.</p>
+    </section>
+
+    <section class="order alt" id="cotizador">
+        <h3 class="sub-heading">Cotizador</h3>
+        <h1 class="heading">Calcula tu pedido</h1>
+        <form action="" id="form-cot" onsubmit="return false">
+            <div class="inputBox">
+                <div class="input">
+                    <span>Plato</span>
+                    <select id="pedido-plato"><option value="">Selecciona un plato...</option><option value="fricase" data-precio="38">Fricasé Paceño - Bs 38</option><option value="sajta" data-precio="35">Sajta de Pollo - Bs 35</option><option value="plato-paceno" data-precio="30">Plato Paceño - Bs 30</option><option value="saltena" data-precio="9">Salteñas - Bs 9</option><option value="chairo" data-precio="28">Chairo Paceño - Bs 28</option><option value="anticuchos" data-precio="25">Anticuchos - Bs 25</option><option value="api-pastel" data-precio="15">Api con Pastel - Bs 15</option><option value="sopa-mani" data-precio="26">Sopa de Maní - Bs 26</option></select>
+                </div>
+                <div class="input">
+                    <span>Cantidad</span>
+                    <input type="number" id="pedido-cantidad" min="1" max="50" value="1">
+                </div>
+            </div>
+            <div class="inputBox">
+                <div class="input">
+                    <span>Servicio</span>
+                    <select id="pedido-servicio"><option value="0">Recojo en el local</option><option value="0.1">Delivery (+10%)</option></select>
+                </div>
+            </div>
+            <div class="total-box">
+                <p id="total-detalle">Elige un plato para calcular tu total.</p>
+                <p>Total a pagar: <strong id="total-valor">Bs 0.00</strong></p>
+            </div>
+            <a href="https://wa.me/59170000000" id="btn-wsp" target="_blank" rel="noopener" class="btn">Enviar pedido por WhatsApp</a>
+            <a href="contacto.html" class="btn gold">Reservar mesa</a>
+        </form>
+    </section>
+    </main>
+
+    <!-- Inicio seccion footer -->
+    <footer>
+        <section class="footer">
+            <div class="box-container">
+                <div class="box">
+                    <h3>Zonas de reparto</h3>
+                    <a href="contacto.html">Centro</a>
+                    <a href="contacto.html">Sopocachi</a>
+                    <a href="contacto.html">Miraflores</a>
+                    <a href="contacto.html">Zona Sur</a>
+                    <a href="contacto.html">El Alto</a>
+                </div>
+
+                <div class="box">
+                    <h3>Enlaces rápidos</h3>
+                    <a href="index.html">Inicio</a>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="catalogo.html">Catálogo</a>
+                    <a href="recursos.html">Recursos</a>
+                    <a href="contacto.html">Contacto</a>
+                </div>
+
+                <div class="box">
+                    <h3>Contacto</h3>
+                    <a href="tel:+59122200000">+591 76703853</a>
+                    <a href="https://wa.me/59170000000" target="_blank" rel="noopener">WhatsApp: 71511110</a>
+                    <a href="mailto:hola@saboresdemitierra.bo">saboresdemitierra@gmail.com</a>
+                    <a href="contacto.html">Av. 16 de Julio (El Prado) Nº 1500, La Paz</a>
+                    
+                </div>
+
+                <div class="box">
+                    <h3>Síguenos</h3>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+                </div>
+            </div>
+
+            <div class="credit">copyright © <span id="anio">2026</span> por <span>Sabores de mi tierra</span> 
+                <p>La Paz, Bolivia</p>
+            </div>
+        </section>
+    </footer>
+    <!-- Final seccion footer -->
+
+
+    <!-- Modal de detalle del plato -->
+    <div class="modal-overlay" id="modal-plato" role="dialog" aria-modal="true" aria-labelledby="modal-nombre">
+        <div class="modal-box">
+            <button type="button" class="cerrar" aria-label="Cerrar">&times;</button>
+            <img id="modal-img" src="img/fricase.jpg" alt="">
+            <div class="modal-info">
+                <h3 id="modal-nombre">Plato</h3>
+                <p id="modal-detalle"></p>
+                <p><strong>Ingredientes:</strong> <span id="modal-ingredientes"></span></p>
+                <p class="modal-precio" id="modal-precio"></p>
+                <a href="#" class="btn" id="modal-pedir">Cotizar este plato</a>
+            </div>
+        </div>
+    </div>
+
+    <button id="arriba" type="button" aria-label="Volver arriba"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!-- Enlace de archivo JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

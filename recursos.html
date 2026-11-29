@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galería de fotos, video y preguntas frecuentes del restaurante Sabores de mi tierra.">
+    <title>Recursos | Sabores de mi tierra - Comida paceña</title>
+    <link rel="icon" type="image/png" href="img/Sabores de mi tierra Sello.png">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <!-- Enlace cdn de Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- Enlace de archivo CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Inicio del header -->
+    <header>
+        <a href="index.html" class="logo"><img src="img/Sabores de mi tierra Sello.png" alt="Logo Sabores de mi tierra">Sabores <span>de mi tierra</span></a>
+
+        <nav class="navbar">
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a class="active" href="recursos.html">Recursos</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <div class="icons">
+            <i class="fas fa-bars" id="menu-bars"></i>
+            <i class="fas fa-search" id="search-icon" title="Buscar"></i>
+            <i class="fas fa-moon" id="tema-btn" title="Cambiar tema"></i>
+            <a href="catalogo.html#cotizador" class="fas fa-shopping-cart" title="Cotizar mi pedido"></a>
+        </div>
+    </header>
+    <!-- Final del header -->
+
+    <!-- formulario de búsqueda -->
+    <form action="catalogo.html" id="search-form">
+        <input type="search" placeholder="Busca un plato (pollo, chuño, maní...)" name="q" id="search-box">
+        <label for="search-box" class="fas fa-search"></label>
+        <i class="fas fa-times" id="close"></i>
+    </form>
+
+    <main>
+    <section class="page-banner">
+        <h1>Recursos y galería</h1>
+        <p>Mira, aprende y resuelve tus dudas</p>
+    </section>
+
+    <section class="galeria" id="galeria">
+        <h3 class="sub-heading">Galería</h3>
+        <h1 class="heading">La Paz en imágenes</h1>
+        <div class="box-container">
+            <div class="box aparecer"><img src="img/teleferico-rojo.jpg" alt="El teleférico sobre La Paz" loading="lazy"><span>El teleférico sobre La Paz</span></div>
+            <div class="box aparecer"><img src="img/mercado-rodriguez.jpg" alt="Mercado de frutas y verduras" loading="lazy"><span>Mercado de frutas y verduras</span></div>
+            <div class="box aparecer"><img src="img/cocina.jpg" alt="Nuestra cocina en acción" loading="lazy"><span>Nuestra cocina en acción</span></div>
+            <div class="box aparecer"><img src="img/mesa-lista.jpg" alt="Mesa lista para compartir" loading="lazy"><span>Mesa lista para compartir</span></div>
+            <div></div>
+            <div class="box aparecer"><img src="img/Plaza_Murillo_en_La_Paz_-_Bolivia.jpg" alt="Plaza del centro paceño" loading="lazy"><span>Plaza del centro paceño</span></div>
+            <div class="box aparecer"><img src="img/Ciudad_de_La_Paz_de_noche.jpg" alt="La Paz de noche" loading="lazy"><span>La Paz de noche</span></div>
+        </div>
+    </section>
+
+    <section class="alt" id="video">
+        <h3 class="sub-heading">Multimedia</h3>
+        <h1 class="heading">Productos paceños que debes probar</h1>
+        
+        <div class="video-wrap">
+            <iframe
+                src="https://www.youtube.com/embed/DM8ENRQAmB8"
+                title="¡PRODUCTOS PACEÑOS que DEBES PROBAR!"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </div>
+        </section>
+
+    <section class="faq" id="faq">
+        <h3 class="sub-heading">Resolvemos tus dudas</h3>
+        <h1 class="heading">Preguntas frecuentes</h1>
+        <div class="accordion">
+            <div class="item">
+                <button type="button" aria-expanded="false">¿Necesito reservar mesa? <i class="fas fa-chevron-down"></i></button>
+                <div class="respuesta"><p>No es obligatorio, pero lo recomendamos los fines de semana y feriados. Puedes reservar desde la página de contacto o por WhatsApp.</p></div>
+            </div>
+            <div class="item">
+                <button type="button" aria-expanded="false">¿Tienen opciones vegetarianas? <i class="fas fa-chevron-down"></i></button>
+                <div class="respuesta"><p>Sí. El Plato Paceño (choclo, queso, habas y papas) y la Sopa de Maní sin carne son opciones vegetarianas. Avísanos al pedir.</p></div>
+            </div>
+            <div class="item">
+                <button type="button" aria-expanded="false">¿Hacen delivery? <i class="fas fa-chevron-down"></i></button>
+                <div class="respuesta"><p>Sí, repartimos en el centro, Sopocachi, Miraflores y la zona Sur con un recargo del 10 % sobre el pedido.</p></div>
+            </div>
+            <div class="item">
+                <button type="button" aria-expanded="false">¿Qué tan picante es la comida? <i class="fas fa-chevron-down"></i></button>
+                <div class="respuesta"><p>El ají amarillo y la llajua dan picor, pero podemos preparar tus platos suaves. Solo dinos cuánto aguantas.</p></div>
+            </div>
+            <div class="item">
+                <button type="button" aria-expanded="false">¿Cuáles son los medios de pago? <i class="fas fa-chevron-down"></i></button>
+                <div class="respuesta"><p>Aceptamos efectivo en bolivianos, transferencia por QR y tarjetas de débito y crédito.</p></div>
+            </div>
+            <div class="item">
+                <button type="button" aria-expanded="false">¿Cuál es el horario de atención? <i class="fas fa-chevron-down"></i></button>
+                <div class="respuesta"><p>De lunes a sábado de 8:00 a 22:00 y los domingos de 8:00 a 16:00.</p></div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Inicio seccion footer -->
+    <footer>
+        <section class="footer">
+            <div class="box-container">
+                <div class="box">
+                    <h3>Zonas de reparto</h3>
+                    <a href="contacto.html">Centro</a>
+                    <a href="contacto.html">Sopocachi</a>
+                    <a href="contacto.html">Miraflores</a>
+                    <a href="contacto.html">Zona Sur</a>
+                    <a href="contacto.html">El Alto</a>
+                </div>
+
+                <div class="box">
+                    <h3>Enlaces rápidos</h3>
+                    <a href="index.html">Inicio</a>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="catalogo.html">Catálogo</a>
+                    <a href="recursos.html">Recursos</a>
+                    <a href="contacto.html">Contacto</a>
+                </div>
+
+                <div class="box">
+                    <h3>Contacto</h3>
+                    <a href="tel:+59122200000">+591 76703853</a>
+                    <a href="https://wa.me/59170000000" target="_blank" rel="noopener">WhatsApp: 71511110</a>
+                    <a href="mailto:hola@saboresdemitierra.bo">saboresdemitierra@gmail.com</a>
+                    <a href="contacto.html">Av. 16 de Julio (El Prado) Nº 1500, La Paz</a>
+                    
+                </div>
+
+                <div class="box">
+                    <h3>Síguenos</h3>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+                </div>
+            </div>
+
+            <div class="credit">copyright © <span id="anio">2026</span> por <span>Sabores de mi tierra</span> 
+                <p>La Paz, Bolivia</p>
+            </div>
+        </section>
+    </footer>
+    <!-- Final seccion footer -->
+
+
+    <!-- Modal de foto ampliada -->
+    <div class="modal-overlay" id="modal-foto" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+        <div class="modal-box" style="max-width:90rem">
+            <button type="button" class="cerrar" aria-label="Cerrar">&times;</button>
+            <img id="foto-grande" src="img/galeria-1.jpg" alt="" style="height:auto;max-height:70vh">
+            <div class="modal-info"><h3 id="foto-pie"></h3></div>
+        </div>
+    </div>
+
+    <button id="arriba" type="button" aria-label="Volver arriba"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!-- Enlace de archivo JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

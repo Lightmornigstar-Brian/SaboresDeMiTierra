@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta o reserva mesa en Sabores de mi tierra, La Paz.">
+    <title>Contacto | Sabores de mi tierra - Comida paceña</title>
+    <link rel="icon" type="image/png" href="img/Sabores de mi tierra Sello.png">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <!-- Enlace cdn de Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- Enlace de archivo CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Inicio del header -->
+    <header>
+        <a href="index.html" class="logo"><img src="img/Sabores de mi tierra Sello.png" alt="Logo Sabores de mi tierra">Sabores <span>de mi tierra</span></a>
+
+        <nav class="navbar">
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="recursos.html">Recursos</a>
+            <a class="active" href="contacto.html">Contacto</a>
+        </nav>
+
+        <div class="icons">
+            <i class="fas fa-bars" id="menu-bars"></i>
+            <i class="fas fa-search" id="search-icon" title="Buscar"></i>
+            <i class="fas fa-moon" id="tema-btn" title="Cambiar tema"></i>
+            <a href="catalogo.html#cotizador" class="fas fa-shopping-cart" title="Cotizar mi pedido"></a>
+        </div>
+    </header>
+    <!-- Final del header -->
+
+    <!-- formulario de búsqueda -->
+    <form action="catalogo.html" id="search-form">
+        <input type="search" placeholder="Busca un plato (pollo, chuño, maní...)" name="q" id="search-box">
+        <label for="search-box" class="fas fa-search"></label>
+        <i class="fas fa-times" id="close"></i>
+    </form>
+
+    <main>
+    <section class="page-banner">
+        <h1>Contáctanos</h1>
+        <p>Reservas, consultas y pedidos especiales</p>
+    </section>
+
+    <section class="order" id="order">
+        <h3 class="sub-heading">Escríbenos</h3>
+        <h1 class="heading">Reservas y consultas</h1>
+
+        <div id="alerta" role="alert"></div>
+
+        <div class="contact-grid">
+            <form action="" id="form-contacto" novalidate>
+                <div class="inputBox">
+                    <div class="input">
+                        <span>Nombre completo *</span>
+                        <input type="text" id="c-nombre" placeholder="Ej. María Choque">
+                        <span class="error"></span>
+                    </div>
+                    <div class="input">
+                        <span>Correo electrónico *</span>
+                        <input type="email" id="c-correo" placeholder="tucorreo@ejemplo.com">
+                        <span class="error"></span>
+                    </div>
+                </div>
+                <div class="inputBox">
+                    <div class="input">
+                        <span>Celular (opcional)</span>
+                        <input type="tel" id="c-telefono" placeholder="Ej. 70000000" maxlength="8">
+                        <span class="error"></span>
+                    </div>
+                    <div class="input">
+                        <span>Asunto *</span>
+                        <select id="c-asunto"><option value="">Selecciona una opción...</option><option>Reserva de mesa</option><option>Pedido a domicilio</option><option>Evento o cumpleaños</option><option>Sugerencia o reclamo</option></select>
+                        <span class="error"></span>
+                    </div>
+                </div>
+                <div class="inputBox">
+                    <div class="input" style="width:100%">
+                        <span>Mensaje *</span>
+                        <textarea id="c-mensaje" maxlength="300" placeholder="Cuéntanos qué necesitas..."></textarea>
+                        <span class="error"></span>
+                        <span class="contador-chars" id="c-contador">0/300</span>
+                    </div>
+                </div>
+                <input type="submit" value="Enviar mensaje" class="btn">
+            </form>
+
+            <aside class="info-card">
+                <h3>Datos de contacto</h3>
+                <p><i class="fas fa-location-dot"></i> Av. 16 de Julio (El Prado) Nº 1500, La Paz</p>
+                <p><i class="fas fa-phone"></i> +591 76703853</p>
+                <p><i class="fab fa-whatsapp"></i> WhatsApp: +591 71511110</p>
+                <p><i class="fas fa-envelope"></i> saboresdemitierra@gmail.com</p>
+                <p><i class="fas fa-clock"></i> Lun-Sáb 8:00-22:00 · Dom 8:00-16:00</p>
+                <iframe class="mapa" title="Mapa del centro de La Paz" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-68.1400%2C-16.5100%2C-68.1200%2C-16.4900&amp;layer=mapnik"></iframe>
+            </aside>
+        </div>
+    </section>
+    </main>
+
+    <!-- Inicio seccion footer -->
+    <footer>
+        <section class="footer">
+            <div class="box-container">
+                <div class="box">
+                    <h3>Zonas de reparto</h3>
+                    <a href="contacto.html">Centro</a>
+                    <a href="contacto.html">Sopocachi</a>
+                    <a href="contacto.html">Miraflores</a>
+                    <a href="contacto.html">Zona Sur</a>
+                    <a href="contacto.html">El Alto</a>
+                </div>
+
+                <div class="box">
+                    <h3>Enlaces rápidos</h3>
+                    <a href="index.html">Inicio</a>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="catalogo.html">Catálogo</a>
+                    <a href="recursos.html">Recursos</a>
+                    <a href="contacto.html">Contacto</a>
+                </div>
+
+                <div class="box">
+                    <h3>Contacto</h3>
+                    <a href="tel:+59122200000">+591 76703853</a>
+                    <a href="https://wa.me/59170000000" target="_blank" rel="noopener">WhatsApp: 71511110</a>
+                    <a href="mailto:hola@saboresdemitierra.bo">saboresdemitierra@gmail.com</a>
+                    <a href="contacto.html">Av. 16 de Julio (El Prado) Nº 1500, La Paz</a>
+                    
+                </div>
+
+                <div class="box">
+                    <h3>Síguenos</h3>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+                </div>
+            </div>
+
+            <div class="credit">copyright © <span id="anio">2026</span> por <span>Sabores de mi tierra</span> 
+                <p>La Paz, Bolivia</p>
+            </div>
+        </section>
+    </footer>
+    <!-- Final seccion footer -->
+
+
+    <button id="arriba" type="button" aria-label="Volver arriba"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!-- Enlace de archivo JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce la historia, misión, visión y equipo del restaurante Sabores de mi tierra.">
+    <title>Nosotros | Sabores de mi tierra - Comida paceña</title>
+    <link rel="icon" type="image/png" href="img/Sabores de mi tierra Sello.png">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <!-- Enlace cdn de Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <!-- Enlace de archivo CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Inicio del header -->
+    <header>
+        <a href="index.html" class="logo"><img src="img/Sabores de mi tierra Sello.png" alt="Logo Sabores de mi tierra">Sabores <span>de mi tierra</span></a>
+
+        <nav class="navbar">
+            <a href="index.html">Inicio</a>
+            <a class="active" href="nosotros.html">Nosotros</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="recursos.html">Recursos</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <div class="icons">
+            <i class="fas fa-bars" id="menu-bars"></i>
+            <i class="fas fa-search" id="search-icon" title="Buscar"></i>
+            <i class="fas fa-moon" id="tema-btn" title="Cambiar tema"></i>
+            <a href="catalogo.html#cotizador" class="fas fa-shopping-cart" title="Cotizar mi pedido"></a>
+        </div>
+    </header>
+    <!-- Final del header -->
+
+    <!-- formulario de búsqueda -->
+    <form action="catalogo.html" id="search-form">
+        <input type="search" placeholder="Busca un plato (pollo, chuño, maní...)" name="q" id="search-box">
+        <label for="search-box" class="fas fa-search"></label>
+        <i class="fas fa-times" id="close"></i>
+    </form>
+
+    <main>
+    <section class="page-banner">
+        <h1>Nuestra historia</h1>
+        <p>Un restaurante nacido de la cocina de casa</p>
+    </section>
+
+    <section class="about" id="about">
+        <h3 class="sub-heading">Sobre nosotros</h3>
+        <h1 class="heading">Quiénes somos</h1>
+        <div class="row">
+            <div class="image aparecer">
+                <img src="img/Restaurante.jpg" alt="Cocina de Sabores de mi tierra con ollas humeantes">
+            </div>
+            <div class="content aparecer">
+                <h3>La mejor comida de mi tierra</h3>
+                <p>Sabores de mi tierra abrió sus puertas en 2012 en el centro de La Paz, cuando la familia Mamani decidió convertir las recetas de la abuela Remedios en un restaurante. Empezamos con cuatro mesas y una olla de fricasé.</p>
+                <p>Hoy trabajamos con productores del altiplano y los Yungas para que cada plato conserve el sabor de siempre: ají amarillo molido en batán, chuño bien lavado y salteñas horneadas cada mañana.</p>
+                <div class="icons-container">
+                    <div class="icons"><i class="fas fa-shipping-fast"></i><span>Delivery en La Paz</span></div>
+                    <div class="icons"><i class="fas fa-qrcode"></i><span>Pagos con QR</span></div>
+                    <div class="icons"><i class="fas fa-clock"></i><span>Abierto todos los días</span></div>
+                </div>
+                <a href="catalogo.html" class="btn">Ver el catálogo</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="valor alt">
+        <h3 class="sub-heading">Lo que nos guía</h3>
+        <h1 class="heading">Misión, visión y valores</h1>
+        <div class="cards">
+            <article class="card-v aparecer"><i class="fas fa-bullseye"></i><h3>Misión</h3><p>Preservar y compartir la gastronomía paceña con productos locales, atención cálida y precios justos.</p></article>
+            <article class="card-v aparecer"><i class="fas fa-mountain"></i><h3>Visión</h3><p>Ser el restaurante de referencia de la cocina tradicional de La Paz, reconocido dentro y fuera de Bolivia.</p></article>
+            <article class="card-v aparecer"><i class="fas fa-handshake"></i><h3>Valores</h3><p>Tradición, respeto por el productor, higiene, hospitalidad y orgullo por nuestra cultura andina.</p></article>
+        </div>
+    </section>
+
+    <section class="valor">
+        <h3 class="sub-heading">Nuestro equipo</h3>
+        <h1 class="heading">Las manos detrás del sabor</h1>
+        <div class="cards">
+            <article class="card-v aparecer"><i class="fas fa-utensils"></i><h3>Remedios Mamani</h3><p>Fundadora y jefa de cocina</p></article>
+            <article class="card-v aparecer"><i class="fas fa-fire-burner"></i><h3>Carlos Quispe</h3><p>Chef de parrilla y anticuchos</p></article>
+            <article class="card-v aparecer"><i class="fas fa-clipboard-list"></i><h3>Lucía Condori</h3><p>Administración y reservas</p></article>
+            <article class="card-v aparecer"><i class="fas fa-motorcycle"></i><h3>Diego Apaza</h3><p>Coordinador de delivery</p></article>
+        </div>
+        <div class="dato aparecer"><strong>Dato curioso:</strong> la palabra <em>sajta</em> viene del aymara y se refiere a los guisos picantes con ají amarillo, uno de los sabores más característicos de La Paz.</div>
+    </section>
+
+    <section class="alt">
+        <div class="stats" style="margin-top:0">
+            <div class="stat"><strong data-meta="14">0</strong><span>Años de tradición</span></div>
+            <div class="stat"><strong data-meta="8">0</strong><span>Platillos típicos</span></div>
+            <div class="stat"><strong data-meta="5000" data-sufijo="+">0</strong><span>Clientes felices</span></div>
+            <div class="stat"><strong data-meta="100" data-sufijo="%">0</strong><span>Sabor paceño</span></div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Inicio seccion footer -->
+    <footer>
+        <section class="footer">
+            <div class="box-container">
+                <div class="box">
+                    <h3>Zonas de reparto</h3>
+                    <a href="contacto.html">Centro</a>
+                    <a href="contacto.html">Sopocachi</a>
+                    <a href="contacto.html">Miraflores</a>
+                    <a href="contacto.html">Zona Sur</a>
+                    <a href="contacto.html">El Alto</a>
+                </div>
+
+                <div class="box">
+                    <h3>Enlaces rápidos</h3>
+                    <a href="index.html">Inicio</a>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="catalogo.html">Catálogo</a>
+                    <a href="recursos.html">Recursos</a>
+                    <a href="contacto.html">Contacto</a>
+                </div>
+
+                <div class="box">
+                    <h3>Contacto</h3>
+                    <a href="tel:+59122200000">+591 76703853</a>
+                    <a href="https://wa.me/59170000000" target="_blank" rel="noopener">WhatsApp: 71511110</a>
+                    <a href="mailto:hola@saboresdemitierra.bo">saboresdemitierra@gmail.com</a>
+                    <a href="contacto.html">Av. 16 de Julio (El Prado) Nº 1500, La Paz</a>
+                    
+                </div>
+
+                <div class="box">
+                    <h3>Síguenos</h3>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+                </div>
+            </div>
+
+            <div class="credit">copyright © <span id="anio">2026</span> por <span>Sabores de mi tierra</span> 
+                <p>La Paz, Bolivia</p>
+            </div>
+        </section>
+    </footer>
+    <!-- Final seccion footer -->
+
+
+    <button id="arriba" type="button" aria-label="Volver arriba"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!-- Enlace de archivo JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
